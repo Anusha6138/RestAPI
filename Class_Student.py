@@ -24,9 +24,9 @@ try:
 
     #2. insert users
     def insert_docs():
-        first_names=["Tyler","Selena","John","Justin","Nicholas"]
-        last_names=["Swift","Gomez","Victoria","Beiber","Hailey"]
-        ages=[15,16,12,11,17]
+        first_names=["Tyler","Selena","John","Justin","Nicholas","test1"]
+        last_names=["Swift","Gomez","Victoria","Beiber","Hailey","test2"]
+        ages=[15,16,12,11,1,25]
         docs=[]
         for f_name,l_name,age in zip(first_names,last_names,ages):
             doc={
